@@ -14,7 +14,7 @@ defineProps({
         <div class="p-4 sm:p-6 bg-violet-50 min-h-screen">
             <div class="max-w-4xl mx-auto">
                 <header class="text-center mb-8">
-                    <h1 class="text-4xl font-bold text-violet-900">Onde vamos?</h1>
+                    <h1 class="text-4xl font-bold text-violet-900">Onde estamos?</h1>
                     <p class="text-violet-700 mt-2 text-lg">Escolha uma opção abaixo</p>
                 </header>
 
